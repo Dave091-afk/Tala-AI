@@ -92,3 +92,42 @@ a, button, .skill-card, .project-card, .project-arrow, .nav-contact {
   .hero-art::before { width: 78%; }
   .contact-inner { border-radius: 10px; }
 }
+
+/* Personal portrait + refined portfolio backdrop */
+body {
+  background:
+    radial-gradient(ellipse at 78% 9%, #8d6bff18, transparent 36rem),
+    radial-gradient(ellipse at 8% 44%, #4b78d10d, transparent 30rem),
+    #090a12;
+}
+.hero-art {
+  overflow: visible;
+  border-radius: 22px;
+  isolation: isolate;
+}
+.hero-art::before {
+  width: 78%;
+  background: linear-gradient(135deg, #a78bfa30, #4f8cff20);
+  filter: blur(62px);
+}
+.hero-portrait {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(78%, 330px);
+  height: 390px;
+  object-fit: cover;
+  object-position: center 28%;
+  border-radius: 46% 46% 18px 18px;
+  border: 1px solid #c7b5ff55;
+  box-shadow: 0 25px 80px #0008, 0 0 48px #9b7cff22;
+  filter: saturate(.92) contrast(1.02);
+}
+.hero-art .art-ring { z-index: 0; }
+.hero-art .art-caption, .hero-art .art-index { z-index: 2; }
+@media (max-width: 760px) {
+  .hero-portrait { width: min(76%, 290px); height: 330px; }
+}
+@media (max-width: 420px) {
+  .hero-portrait { height: 300px; }
+}
